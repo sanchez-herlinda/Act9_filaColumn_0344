@@ -1,16 +1,5 @@
 # myapp
 
-A new Flutter project.
+<img width="486" height="810" alt="image" src="https://github.com/user-attachments/assets/05948205-54eb-4af6-b256-d01653d2eb1e" />
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="493" height="860" alt="image" src="https://github.com/user-attachments/assets/d0d8ce43-d1cb-4474-aad0-d7ed031c84ad" />
